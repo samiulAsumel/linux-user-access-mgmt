@@ -247,3 +247,7 @@ MIT License — free for commercial use.
 ---
 
 *Built with Bash · Designed for RHEL 9 · Production-grade from day one*
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
